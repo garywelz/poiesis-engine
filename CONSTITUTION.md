@@ -43,6 +43,10 @@ is no separate repo per type.
 
 Both (a) and (b) are provisional and will be drafted in a later pass.
 
+Working notes toward the ethos (not adopted, not this file) live in
+[`docs/notes-toward-ethos.md`](docs/notes-toward-ethos.md). The Poiesis Engine's
+goal is not the Knowledge Engine's goal. Do not collapse them.
+
 ---
 
 ## Engineering discipline (carried over; not inverted)
