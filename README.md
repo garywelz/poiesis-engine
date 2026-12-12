@@ -1,7 +1,7 @@
 # Poiesis Engine
 
 The Poiesis Engine is the creative and narrative counterpart to the
-[Knowledge Engine](https://github.com/garywelz/copernicus-web) (copernicus-web).
+[Knowledge Engine](https://github.com/garywelz/copernicus-web) (copernicus-web) a private repo.
 
 Where the Knowledge Engine is empirical and Copernican — truth-seeking,
 citation-grounded, honesty as the binding guardrail — this engine inverts the
@@ -41,4 +41,4 @@ until that is an explicit, separate decision.
 
 - **Constitution** — [`CONSTITUTION.md`](CONSTITUTION.md) (placeholder)
 - **Design docs** — [`docs/`](docs/)
-- **Knowledge Engine** — [copernicus-web](https://github.com/garywelz/copernicus-web)
+- **Knowledge Engine** — [copernicus-web](https://github.com/garywelz/copernicus-web) a private repo.
